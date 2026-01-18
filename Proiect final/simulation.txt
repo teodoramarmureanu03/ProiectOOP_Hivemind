@@ -1,0 +1,17 @@
+       RAPORT FINAL HIVEMIND
+Durata: 1000 ticks
+
+STATISTICI PACHETE:
+  Livrate la timp: 50
+  Livrate intarziat: 0
+  Nelivrate: 0
+  TOTAL: 50
+STATISTICI AGENTI:
+  Morti: 0
+  Supravietuitori: 6
+PROFIT:
+  Rewards: +25829 credite
+  Costuri operare: -4605 credite
+  Penalizari: -0 credite
+  PROFIT NET: 21224 credite
+

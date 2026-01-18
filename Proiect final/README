@@ -1,0 +1,3 @@
+Pt a porni aplicatia, scrieti urmaatoarele comenzi in powershell
+g++ -std=c++17 main.cpp -o hivemind.exe
+./hivemind.exe
